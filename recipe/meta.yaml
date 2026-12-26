@@ -3,7 +3,7 @@
 
 package:
   name: r-spatialvx
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 967c7f533c03c42057b7b3fffeb2861f9ee7b8643bea298014768b32a9ae26e0
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
